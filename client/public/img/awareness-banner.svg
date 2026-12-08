@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" role="img" aria-label="Donated blood bag and heart">
+  <circle cx="400" cy="130" r="120" fill="#fff" opacity=".12"/>
+  <circle cx="400" cy="130" r="80" fill="#fff" opacity=".12"/>
+  <path d="M320 70h90a22 22 0 0 1 22 22v96a50 50 0 0 1-50 50h-34a50 50 0 0 1-50-50V92a22 22 0 0 1 22-22z" fill="#fff" opacity=".96"/>
+  <path d="M324 150h82v38a38 38 0 0 1-38 38h-6a38 38 0 0 1-38-38z" fill="#d6203c"/>
+  <path d="M324 150c20 -10 40 10 60 0s16 -8 22 -2v-2h0v4h-82z" fill="#d6203c"/>
+  <rect x="350" y="44" width="40" height="30" rx="6" fill="#fff" opacity=".9"/>
+  <path d="M370 206c-17-12-26-20-26-31 0-7 5-12 12-12 5 0 10 3 14 7 4-4 9-7 14-7 7 0 12 5 12 12 0 11-9 19-26 31z" fill="#fff"/>
+  <path d="M370 44V20c0-12-10-18-24-18H200" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".8"/>
+  <path d="M30 230h110l16-30 26 56 22-42 18 16h120" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+</svg>

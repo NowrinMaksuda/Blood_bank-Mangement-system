@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" role="img" aria-label="Blood drop with a heart, surrounded by medical crosses">
+  <defs>
+    <linearGradient id="d" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff6b7f"/><stop offset="1" stop-color="#b30d28"/></linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  </defs>
+  <circle cx="320" cy="270" r="215" fill="#fff" opacity=".10"/>
+  <circle cx="320" cy="270" r="160" fill="#fff" opacity=".12"/>
+  <path d="M320 70C320 70 200 215 200 300a120 120 0 0 0 240 0C440 215 320 70 320 70z" fill="url(#d)"/>
+  <path d="M320 70C320 70 200 215 200 300a120 120 0 0 0 240 0C440 215 320 70 320 70z" fill="url(#g)"/>
+  <path d="M250 300c0-40 18-75 45-110" stroke="#fff" stroke-opacity=".55" stroke-width="12" stroke-linecap="round" fill="none"/>
+  <path d="M320 378c-46-33-72-57-72-88 0-21 15-36 35-36 15 0 29 8 37 20 8-12 22-20 37-20 20 0 35 15 35 36 0 31-26 55-72 88z" fill="#fff"/>
+  <g fill="#fff" opacity=".9">
+    <path d="M96 120h14v-14h14v14h14v14h-14v14h-14v-14H96z"/>
+    <path d="M520 90h12V78h12v12h12v12h-12v12h-12v-12h-12z"/>
+    <path d="M540 360h14v-14h14v14h14v14h-14v14h-14v-14h-14z"/>
+    <path d="M70 330h10v-10h10v10h10v10H90v10H80v-10H70z"/>
+  </g>
+  <g fill="#fff" opacity=".55">
+    <path d="M130 230c0 0-14 17-14 25a14 14 0 0 0 28 0c0-8-14-25-14-25z"/>
+    <path d="M500 230c0 0-11 14-11 20a11 11 0 0 0 22 0c0-6-11-20-11-20z"/>
+    <path d="M470 440c0 0-9 11-9 16a9 9 0 0 0 18 0c0-5-9-16-9-16z"/>
+  </g>
+  <path d="M20 468h150l22-40 36 78 30-58 24 20h338" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity=".75"/>
+</svg>

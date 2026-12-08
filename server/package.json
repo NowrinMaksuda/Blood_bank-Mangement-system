@@ -1,0 +1,20 @@
+{
+  "name": "bloodbridge-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BloodBridge API (Node.js + Express + PostgreSQL + Firebase Admin)",
+  "main": "index.js",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "firebase:sync": "node scripts/firebase-users.js",
+    "create-admin": "node scripts/firebase-users.js create-admin",
+    "smoke": "node smoke_test.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "firebase-admin": "^13.0.2",
+    "pg": "^8.13.1"
+  }
+}
